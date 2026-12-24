@@ -66,3 +66,11 @@ payload:
   - DOMAIN,np-edge.itunes.apple.com
   - DOMAIN,linear-cdn.apple.com
   - DOMAIN,tv.applemusic.com
+
+  #################### Midjourney & Nijijourney (与 Cloudflare/Discord 同走延迟最低避免 Turnstile 跨节点)
+  - DOMAIN-SUFFIX,midjourney.com
+  - DOMAIN-SUFFIX,nijijourney.com
+  - DOMAIN-SUFFIX,mj.run
+  - DOMAIN-SUFFIX,spellbrush.com
+  - DOMAIN,midjourney.ghost.io
+  - DOMAIN,q7qtb4pt5dq3.statuspage.io
