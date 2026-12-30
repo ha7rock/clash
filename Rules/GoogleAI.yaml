@@ -5,6 +5,8 @@ payload:
 - DOMAIN,ai.google.dev
 - DOMAIN,makersuite.google.com
 - DOMAIN,alkalimakersuite-pa.clients6.google.com
+- DOMAIN,geminiweb-pa.clients6.google.com
+- DOMAIN,push.clients6.google.com
 
 #################### DOMAIN-SUFFIX
 - DOMAIN-SUFFIX,google.dev
@@ -26,3 +28,6 @@ payload:
 - DOMAIN-SUFFIX,deepmind.com
 - DOMAIN-SUFFIX,deepmind.google
 - DOMAIN-SUFFIX,generativeai.google
+- DOMAIN-SUFFIX,ai.google
+- DOMAIN-SUFFIX,gemini.app.google
+- DOMAIN-SUFFIX,notebook.google.com
