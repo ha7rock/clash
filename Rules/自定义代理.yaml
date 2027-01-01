@@ -55,18 +55,6 @@ payload:
   - DOMAIN-SUFFIX,www.acgkkk.com # ACGUUU资源站
   - DOMAIN-SUFFIX,www.gtloli.eu.org # 哥特动漫王国
 
-  #################### Apple TV+
-  - DOMAIN-SUFFIX,tv.apple.com
-  - DOMAIN,uts-api.itunes.apple.com
-  - DOMAIN,play.itunes.apple.com
-  - DOMAIN,play-edge.itunes.apple.com
-  - DOMAIN,hls.itunes.apple.com
-  - DOMAIN,hls-amt.itunes.apple.com
-  - DOMAIN,hls-svod.itunes.apple.com
-  - DOMAIN,np-edge.itunes.apple.com
-  - DOMAIN,linear-cdn.apple.com
-  - DOMAIN,tv.applemusic.com
-
   #################### Midjourney & Nijijourney (与 Cloudflare/Discord 同走延迟最低避免 Turnstile 跨节点)
   - DOMAIN-SUFFIX,midjourney.com
   - DOMAIN-SUFFIX,nijijourney.com
